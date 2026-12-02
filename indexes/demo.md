@@ -277,56 +277,57 @@
 269. [UBX100 FreeMASTER evaluation GUI](#dm-ubx100-freemaster-gui)
 270. [UBX100 RF toolbox application](#dm-ubx100-rf-toolbox-application)
 271. [UBX100 flashloader demo application](#dm-ubx100-flashloader)
-272. [UWB Nearby Interaction with phones](#dm-uwb-nearby-interaction-with-phones)
-273. [UWB Presence Detection demo](#dm-uwb-presence-detection-demo)
-274. [Using EZH to implement camera interface in lpc55 series mcu](#dm-lpc55s69-camera-interface-by-ezh)
-275. [Using SmartDMA to implement camera interface in MCXN236](#dm-mcxn236-camera-interface-by-smartdma)
-276. [VLM Edge Studio](#vlm-edge-studio)
-277. [Vehicle Comfort Control for FRDM-A-S32K344](#dm-vehicle-comfort-control-s32k344)
-278. [Vehicle Lighting Control for Daylight and Hazard Signals](#dm-vehicle-lighting-signals-frdm-a-s32k344)
-279. [Vehicle Lighting Control for Daylight and Hazard Signals on FRDM-A-S32K312](#dm-vehicle-lighting-signals-frdm-a-s32k312)
-280. [Very simple serial bootloader for NXP MCU](#dm-nxp_mcu_easy_bootloader)
-281. [Visual Heart Rate Monitor](#dm-visual-heart-rate-monitor-s32k312)
-282. [Visualizing Sensor Data with FreeMASTER: Motion and Temperature](#dm-motion-temperature-freemaster-s32k358)
-283. [Vital Health Signal Visual Monitor On FRDM-A-S32K344](#dm-vital-health-signal-visual-monitor-s32k344)
-284. [Wake Up from Sleep Through Magnetic Detection](#dm-reed-low-power-s32k312)
-285. [Wake Up from Sleep via GPIO Button Press](#dm-gpio-button-wakeup-s32k344)
-286. [Weather Visual Monitor](#dm-weather-visual-monitor-s32k344)
-287. [Wi-Fi Easy Connect (DPP) In-Band Provisioning Demo on RT1060EVKC with IW612](#dm-dpp-in-band-provisioning-rt1060-iw612)
-288. [Wi-Fi Scan and Connectivity Demo on RW612BGA](#dm-wifi-set-up-ping)
-289. [Wi-Fi Sensing using Sniffer on RW61x with Zephyr OS](#dm-wifi-sensing-using-sniffer-on-rw61x-with-zephyr-os)
-290. [Wi-Fi and BLE Provisioning with LVGL UI on FRDM-RW612 running on Zephyr](#dm-wifi-and-ble-provisioning-with-lvgl-on-frdm-rw612-running-on-zephyr-os)
-291. [Wi-Fi connect using LCD interface on FRDM-MCXN947 using Wi-Fi expansion board FRDM-IW416-AW-AM510](#dm-wifi-lcd-connect-frdm-mcxn947)
-292. [Wi-Fi to Ethernet Bridging on RT1170EVKB and IW612](#dm-wifi-to-ethernet-bridging-on-rt1170evkb-and-iw612)
-293. [WiFi AP and BLE Peripheral on RDRW612BGA](#dm-wifi-ap-and-ble-peripheral-on-rdrw612bga)
-294. [WiFi CLI M2 FRDM MCXN947](#dm-wifi-cli-frdm-mcxn947)
-295. [WiFi provisioning using BLE on RT1170 EVKB using Wi-Fi Module Murata 2EL](#dm-wifi-provisioning-using-ble)
-296. [Wireless Co-Processor Enabled Motor Control](#dm-mc-pmsm-ncp-frdm-mcxa156)
-297. [Wireless RFTM Application for Performance Testing of RW612 board](#dm-wireless-rf-test-mode-demo)
-298. [Wireless uart throughput On RT1060EVKC and IW416](#dm-wireless-uart-throughput-on-rt1060evkc-and-iw416)
-299. [Write a file to microSD Card](#dm-sd-card-write-file-s32k356)
-300. [[OOBE-MCXW71] Controlling LEDS using BLE Wireless UART](#dm-mcx-wireless-uart-leds)
-301. [[RT1060 + IW416] MQTT client using Wi-Fi](#dm-wifi-sta-mqtt)
-302. [afci 8ch mcxn547 demo](#dm-afci-8ch-mcxn547)
-303. [demo project to use the module sCan](#dm-loc-apps-kw47)
-304. [eIQ GenAI Flow Demonstrator](#dm-eiq-genai-flow-demonstrator)
-305. [i.MX Driver Monitor System](#nxp-demo-experience-demos-list_scripts_machine_learning_dms)
-306. [i.MX Machine Learning Benchmark Tool](#nxp-demo-experience-demos-list_scripts_machine_learning_ml_benchmark)
-307. [i.MX RT1170 + NAFE13388 drivers and demos](#dm-nafe_rt1170)
-308. [i.MX RT1170 Mirror and control android phone using Zephyr](#dm-i-mx-rt1170-android-phone-screen-mirroring)
-309. [i.MX RT1180 based Holoscan Sensor Bridge (HSB)](#dm-rt1180-hsb)
-310. [i.MX Smart Fitness](#nxp-demo-experience-demos-list_scripts_machine_learning_imx_smart_fitness)
-311. [i.MX Smart Kitchen](#nxp-demo-experience-demos-list_scripts_multimedia_smart_kitchen)
-312. [i.MX V4L2 Video Test Tool](#nxp-demo-experience-demos-list_scripts_multimedia_gstreamer_video_test)
-313. [i.MX93 Low Power Machine Learning](#nxp-demo-experience-demos-list_scripts_machine_learning_low_power_ml)
-314. [i.MX93 Smart Appliance for MATTER](#meta-smart-appliance)
-315. [low power measurement on mcxn236](#dm-low-power-measurement-on-mcxn236)
-316. [matter zigbee bridge rw612](#dm-matter-zigbee-bridge-rw612)
-317. [vital signal monitor](#dm-mcxn947-lcd-heart-rate-spo2)
-318. [wolfSSH RGB Server using Zephyr RTOS](#nxp-appcodehub_dm-wolfssh-rgb-server-with-zephyr)
-319. [wolfSSL MQTT AWS Test using Zephyr RTOS](#nxp-appcodehub_dm-wolfmqtt-publisher-client-with-zephyr)
-320. [wolfSSL TLSv1.3 Hello Server Doing Post-Quantum Cryptography using Zephyr RTOS](#nxp-appcodehub_dm-wolfssl-tls-hello-server-pqc-with-zephyr)
-321. [wolfSSL TLSv1.3 Hello Server using Zephyr RTOS](#nxp-appcodehub_dm-wolftpm-wolfssl-tls-with-zephyr)
+272. [USB Dual CDC to Dual CAN/CAN FD Bridge on FRDM-MCXA287](#dm-mcxa287-usb-to-dual-can-fd-bridge)
+273. [UWB Nearby Interaction with phones](#dm-uwb-nearby-interaction-with-phones)
+274. [UWB Presence Detection demo](#dm-uwb-presence-detection-demo)
+275. [Using EZH to implement camera interface in lpc55 series mcu](#dm-lpc55s69-camera-interface-by-ezh)
+276. [Using SmartDMA to implement camera interface in MCXN236](#dm-mcxn236-camera-interface-by-smartdma)
+277. [VLM Edge Studio](#vlm-edge-studio)
+278. [Vehicle Comfort Control for FRDM-A-S32K344](#dm-vehicle-comfort-control-s32k344)
+279. [Vehicle Lighting Control for Daylight and Hazard Signals](#dm-vehicle-lighting-signals-frdm-a-s32k344)
+280. [Vehicle Lighting Control for Daylight and Hazard Signals on FRDM-A-S32K312](#dm-vehicle-lighting-signals-frdm-a-s32k312)
+281. [Very simple serial bootloader for NXP MCU](#dm-nxp_mcu_easy_bootloader)
+282. [Visual Heart Rate Monitor](#dm-visual-heart-rate-monitor-s32k312)
+283. [Visualizing Sensor Data with FreeMASTER: Motion and Temperature](#dm-motion-temperature-freemaster-s32k358)
+284. [Vital Health Signal Visual Monitor On FRDM-A-S32K344](#dm-vital-health-signal-visual-monitor-s32k344)
+285. [Wake Up from Sleep Through Magnetic Detection](#dm-reed-low-power-s32k312)
+286. [Wake Up from Sleep via GPIO Button Press](#dm-gpio-button-wakeup-s32k344)
+287. [Weather Visual Monitor](#dm-weather-visual-monitor-s32k344)
+288. [Wi-Fi Easy Connect (DPP) In-Band Provisioning Demo on RT1060EVKC with IW612](#dm-dpp-in-band-provisioning-rt1060-iw612)
+289. [Wi-Fi Scan and Connectivity Demo on RW612BGA](#dm-wifi-set-up-ping)
+290. [Wi-Fi Sensing using Sniffer on RW61x with Zephyr OS](#dm-wifi-sensing-using-sniffer-on-rw61x-with-zephyr-os)
+291. [Wi-Fi and BLE Provisioning with LVGL UI on FRDM-RW612 running on Zephyr](#dm-wifi-and-ble-provisioning-with-lvgl-on-frdm-rw612-running-on-zephyr-os)
+292. [Wi-Fi connect using LCD interface on FRDM-MCXN947 using Wi-Fi expansion board FRDM-IW416-AW-AM510](#dm-wifi-lcd-connect-frdm-mcxn947)
+293. [Wi-Fi to Ethernet Bridging on RT1170EVKB and IW612](#dm-wifi-to-ethernet-bridging-on-rt1170evkb-and-iw612)
+294. [WiFi AP and BLE Peripheral on RDRW612BGA](#dm-wifi-ap-and-ble-peripheral-on-rdrw612bga)
+295. [WiFi CLI M2 FRDM MCXN947](#dm-wifi-cli-frdm-mcxn947)
+296. [WiFi provisioning using BLE on RT1170 EVKB using Wi-Fi Module Murata 2EL](#dm-wifi-provisioning-using-ble)
+297. [Wireless Co-Processor Enabled Motor Control](#dm-mc-pmsm-ncp-frdm-mcxa156)
+298. [Wireless RFTM Application for Performance Testing of RW612 board](#dm-wireless-rf-test-mode-demo)
+299. [Wireless uart throughput On RT1060EVKC and IW416](#dm-wireless-uart-throughput-on-rt1060evkc-and-iw416)
+300. [Write a file to microSD Card](#dm-sd-card-write-file-s32k356)
+301. [[OOBE-MCXW71] Controlling LEDS using BLE Wireless UART](#dm-mcx-wireless-uart-leds)
+302. [[RT1060 + IW416] MQTT client using Wi-Fi](#dm-wifi-sta-mqtt)
+303. [afci 8ch mcxn547 demo](#dm-afci-8ch-mcxn547)
+304. [demo project to use the module sCan](#dm-loc-apps-kw47)
+305. [eIQ GenAI Flow Demonstrator](#dm-eiq-genai-flow-demonstrator)
+306. [i.MX Driver Monitor System](#nxp-demo-experience-demos-list_scripts_machine_learning_dms)
+307. [i.MX Machine Learning Benchmark Tool](#nxp-demo-experience-demos-list_scripts_machine_learning_ml_benchmark)
+308. [i.MX RT1170 + NAFE13388 drivers and demos](#dm-nafe_rt1170)
+309. [i.MX RT1170 Mirror and control android phone using Zephyr](#dm-i-mx-rt1170-android-phone-screen-mirroring)
+310. [i.MX RT1180 based Holoscan Sensor Bridge (HSB)](#dm-rt1180-hsb)
+311. [i.MX Smart Fitness](#nxp-demo-experience-demos-list_scripts_machine_learning_imx_smart_fitness)
+312. [i.MX Smart Kitchen](#nxp-demo-experience-demos-list_scripts_multimedia_smart_kitchen)
+313. [i.MX V4L2 Video Test Tool](#nxp-demo-experience-demos-list_scripts_multimedia_gstreamer_video_test)
+314. [i.MX93 Low Power Machine Learning](#nxp-demo-experience-demos-list_scripts_machine_learning_low_power_ml)
+315. [i.MX93 Smart Appliance for MATTER](#meta-smart-appliance)
+316. [low power measurement on mcxn236](#dm-low-power-measurement-on-mcxn236)
+317. [matter zigbee bridge rw612](#dm-matter-zigbee-bridge-rw612)
+318. [vital signal monitor](#dm-mcxn947-lcd-heart-rate-spo2)
+319. [wolfSSH RGB Server using Zephyr RTOS](#nxp-appcodehub_dm-wolfssh-rgb-server-with-zephyr)
+320. [wolfSSL MQTT AWS Test using Zephyr RTOS](#nxp-appcodehub_dm-wolfmqtt-publisher-client-with-zephyr)
+321. [wolfSSL TLSv1.3 Hello Server Doing Post-Quantum Cryptography using Zephyr RTOS](#nxp-appcodehub_dm-wolfssl-tls-hello-server-pqc-with-zephyr)
+322. [wolfSSL TLSv1.3 Hello Server using Zephyr RTOS](#nxp-appcodehub_dm-wolftpm-wolfssl-tls-with-zephyr)
 
 <!-- dm-mc-pmsm-triple-mcxa34x/. -->
 ## 1.  MCXA34X  triple motor control demo using HVP board<a id="dm-mc-pmsm-triple-mcxa34x"></a> <a href="#top" style="float:right">⤒</a>
@@ -5564,8 +5565,26 @@ The UBX100 flashloader demo application demonstrates how a host MCU can interact
 #### **Repository URL:** https://github.com/NXP-APPCODEHUB/dm-ubx100-flashloader/tree/main
 #### **ACH URL:**        https://mcuxpresso.nxp.com/appcodehub?search=dm-ubx100-flashloader
 
+<!-- dm-mcxa287-usb-to-dual-can-fd-bridge/. -->
+## 272. USB Dual CDC to Dual CAN/CAN FD Bridge on FRDM-MCXA287<a id="dm-mcxa287-usb-to-dual-can-fd-bridge"></a> <a href="#top" style="float:right">⤒</a>
+
+### Overview
+This project implements a USB-to-dual-CAN bridge on the NXP FRDM-MCXA287 development board using the MCUXpresso SDK. A native high-speed USB composite device exposes two CDC ACM virtual serial ports, independently connecting CDC0 to CAN0 and CDC1 to CAN1.<br />The bare-metal firmware supports Classical CAN and CAN FD, 11-bit standard and 29-bit extended identifiers, CAN FD bit-rate switching, and payloads up to 64 bytes. Each channel provides independently configurable bit rates and bidirectional communication through an ASCII command protocol.<br />A standalone HTML GUI provide channel configuration, frame transmission, and receive monitoring. The HTML GUI uses Web Serial in desktop Chrome or Edge and supports trace filtering and CSV export.<br />The project includes firmware protocol regression tests and a PCAN-USB FD interoperability test script. It provides a starting point for CAN/CAN FD evaluation, debugging, and PC-based communication with two independent CAN buses.
+
+#### Families:           MCX 
+#### Toolchains:         VS Code 
+#### Peripherals:        CAN, USB 
+#### Categories:         Industrial 
+#### Application format: Project File (MCUX/MDK/IAR)
+#### Compatible boards:
+* [FRDM-MCXA287]()
+
+
+#### **Repository URL:** https://github.com/NXP-APPCODEHUB/dm-mcxa287-usb-to-dual-can-fd-bridge/tree/main
+#### **ACH URL:**        https://mcuxpresso.nxp.com/appcodehub?search=dm-mcxa287-usb-to-dual-can-fd-bridge
+
 <!-- dm-uwb-nearby-interaction-with-phones/. -->
-## 272. UWB Nearby Interaction with phones<a id="dm-uwb-nearby-interaction-with-phones"></a> <a href="#top" style="float:right">⤒</a>
+## 273. UWB Nearby Interaction with phones<a id="dm-uwb-nearby-interaction-with-phones"></a> <a href="#top" style="float:right">⤒</a>
 
 ### Overview
 Our demonstration showcases how our accessory uses <strong>Nearby Interaction</strong> protocol to communicate seamlessly with Apple® or Android devices equipped with <strong>Ultra‑Wideband (UWB)</strong> technology. You’ll see how precisely the device can detect distance and direction, enabling intuitive, real‑time interactions that feel smooth, responsive, and effortless.
@@ -5584,7 +5603,7 @@ Our demonstration showcases how our accessory uses <strong>Nearby Interaction</s
 #### **ACH URL:**        https://mcuxpresso.nxp.com/appcodehub?search=dm-uwb-nearby-interaction-with-phones
 
 <!-- dm-uwb-presence-detection-demo/. -->
-## 273. UWB Presence Detection demo<a id="dm-uwb-presence-detection-demo"></a> <a href="#top" style="float:right">⤒</a>
+## 274. UWB Presence Detection demo<a id="dm-uwb-presence-detection-demo"></a> <a href="#top" style="float:right">⤒</a>
 
 ### Overview
 Our demonstration showcases a seamless and intelligent sensing experience by uniting ultra‑low‑power presence detection with instant, high‑accuracy positioning.In its standby state, the system continuously monitors its surroundings with minimal energy usage, remaining ever‑ready to react the moment activity enters the detection zone.As soon as presence is detected, the application instantly shifts into active tracking mode, precisely identifying and continuously updating the position of the nearest target on a clean, real‑time 2D map. This smooth transition—from passive monitoring to dynamic spatial awareness—delivers both optimal power efficiency and exceptional responsiveness.The result is a next‑generation sensing solution perfectly suited for smart environments, automation, security systems, robotics, and any application where knowing not only that something is there, but exactly where it is, makes all the difference.<br />
@@ -5603,7 +5622,7 @@ Our demonstration showcases a seamless and intelligent sensing experience by uni
 #### **ACH URL:**        https://mcuxpresso.nxp.com/appcodehub?search=dm-uwb-presence-detection-demo
 
 <!-- dm-lpc55s69-camera-interface-by-ezh/. -->
-## 274. Using EZH to implement camera interface in lpc55 series mcu<a id="dm-lpc55s69-camera-interface-by-ezh"></a> <a href="#top" style="float:right">⤒</a>
+## 275. Using EZH to implement camera interface in lpc55 series mcu<a id="dm-lpc55s69-camera-interface-by-ezh"></a> <a href="#top" style="float:right">⤒</a>
 
 ### Overview
  This demo introduces a parallel interface for the camera solution for LPC55(S)xx.<br><br>
@@ -5621,7 +5640,7 @@ Our demonstration showcases a seamless and intelligent sensing experience by uni
 #### **ACH URL:**        https://mcuxpresso.nxp.com/appcodehub?search=dm-lpc55s69-camera-interface-by-ezh
 
 <!-- dm-mcxn236-camera-interface-by-smartdma/. -->
-## 275. Using SmartDMA to implement camera interface in MCXN236<a id="dm-mcxn236-camera-interface-by-smartdma"></a> <a href="#top" style="float:right">⤒</a>
+## 276. Using SmartDMA to implement camera interface in MCXN236<a id="dm-mcxn236-camera-interface-by-smartdma"></a> <a href="#top" style="float:right">⤒</a>
 
 ### Overview
  This demo introduces a parallel interface for the camera solution for MCXN236 
@@ -5641,7 +5660,7 @@ Our demonstration showcases a seamless and intelligent sensing experience by uni
 #### **ACH URL:**        https://mcuxpresso.nxp.com/appcodehub?search=dm-mcxn236-camera-interface-by-smartdma
 
 <!-- vlm-edge-studio/. -->
-## 276. VLM Edge Studio<a id="vlm-edge-studio"></a> <a href="#top" style="float:right">⤒</a>
+## 277. VLM Edge Studio<a id="vlm-edge-studio"></a> <a href="#top" style="float:right">⤒</a>
 
 ### Overview
 Experience real-time video analysis at the edge with <strong>Ara240</strong>, powered by NXP’s <strong>VLM Edge Studio</strong>. This solution delivers instant, text-based descriptions of live video feeds driven by advanced vision-language intelligence. By running Video Language Models (VLMs) locally on the NXP <strong>Ara240</strong> Discrete Neural Processing Unit (DNPU) it interprets visual events as they happen, ensuring high-performance, low-latency scene understanding without relying on the cloud. Designed to showcase the performance, scalability, and responsiveness of the <strong>Ara240</strong> architecture, this application demonstrates the power of localized intelligence by executing advanced AI workloads directly at the edge. By leveraging the <strong>Ara240</strong> compute capabilities for high-performance, on-device inference, the system eliminates cloud dependency and drastically reduces latency. The result is real-time, autonomous decision-making engineered for next-generation smart cameras, industrial automation, and intelligent edge ecosystems.
@@ -5660,7 +5679,7 @@ Experience real-time video analysis at the edge with <strong>Ara240</strong>, po
 #### **ACH URL:**        https://mcuxpresso.nxp.com/appcodehub?search=vlm-edge-studio
 
 <!-- dm-vehicle-comfort-control-s32k344/. -->
-## 277. Vehicle Comfort Control for FRDM-A-S32K344<a id="dm-vehicle-comfort-control-s32k344"></a> <a href="#top" style="float:right">⤒</a>
+## 278. Vehicle Comfort Control for FRDM-A-S32K344<a id="dm-vehicle-comfort-control-s32k344"></a> <a href="#top" style="float:right">⤒</a>
 
 ### Overview
 This demo demonstrates vehicle comfort control focused on power window operation and cabin temperature monitoring using embedded peripherals on the S32K344 platform. Window movement is controlled based on user inputs, enabling up/down actions with basic safety or limit handling logic. In parallel, temperature data is acquired from a sensor and processed to provide real-time monitoring feedback. System responses are indicated through LEDs, buttons, or communication interfaces, illustrating how essential comfort features can be implemented and validated. The example highlights efficient use of S32K3 peripherals, real-time control, and sensor integration in an automotive context.
@@ -5677,7 +5696,7 @@ This demo demonstrates vehicle comfort control focused on power window operation
 #### **ACH URL:**        https://mcuxpresso.nxp.com/appcodehub?search=dm-vehicle-comfort-control-s32k344
 
 <!-- dm-vehicle-lighting-signals-frdm-a-s32k344/. -->
-## 278. Vehicle Lighting Control for Daylight and Hazard Signals<a id="dm-vehicle-lighting-signals-frdm-a-s32k344"></a> <a href="#top" style="float:right">⤒</a>
+## 279. Vehicle Lighting Control for Daylight and Hazard Signals<a id="dm-vehicle-lighting-signals-frdm-a-s32k344"></a> <a href="#top" style="float:right">⤒</a>
 
 ### Overview
 This demo demonstrates control of vehicle lighting systems using embedded peripherals. Daylight running lights and hazard signals are managed based on input conditions, with real-time feedback through LEDs. The example highlights how automotive lighting features can be implemented and tested on an embedded platform
@@ -5697,7 +5716,7 @@ This demo demonstrates control of vehicle lighting systems using embedded periph
 #### **ACH URL:**        https://mcuxpresso.nxp.com/appcodehub?search=dm-vehicle-lighting-signals-frdm-a-s32k344
 
 <!-- dm-vehicle-lighting-signals-frdm-a-s32k312/. -->
-## 279. Vehicle Lighting Control for Daylight and Hazard Signals on FRDM-A-S32K312<a id="dm-vehicle-lighting-signals-frdm-a-s32k312"></a> <a href="#top" style="float:right">⤒</a>
+## 280. Vehicle Lighting Control for Daylight and Hazard Signals on FRDM-A-S32K312<a id="dm-vehicle-lighting-signals-frdm-a-s32k312"></a> <a href="#top" style="float:right">⤒</a>
 
 ### Overview
 This demo demonstrates control of vehicle lighting systems using embedded peripherals. Daylight running lights and hazard signals are managed based on input conditions, with real-time feedback through LEDs. The example highlights how automotive lighting features can be implemented and tested on an embedded platform, FRDM-A-S32K312
@@ -5714,7 +5733,7 @@ This demo demonstrates control of vehicle lighting systems using embedded periph
 #### **ACH URL:**        https://mcuxpresso.nxp.com/appcodehub?search=dm-vehicle-lighting-signals-frdm-a-s32k312
 
 <!-- dm-nxp_mcu_easy_bootloader/. -->
-## 280. Very simple serial bootloader for NXP MCU<a id="dm-nxp_mcu_easy_bootloader"></a> <a href="#top" style="float:right">⤒</a>
+## 281. Very simple serial bootloader for NXP MCU<a id="dm-nxp_mcu_easy_bootloader"></a> <a href="#top" style="float:right">⤒</a>
 
 ### Overview
  Simplified version of XP official MCUBOOT, implemented in C, removing most of the features and only retaining serial download functionality. 
@@ -5731,7 +5750,7 @@ This demo demonstrates control of vehicle lighting systems using embedded periph
 #### **ACH URL:**        https://mcuxpresso.nxp.com/appcodehub?search=dm-nxp_mcu_easy_bootloader
 
 <!-- dm-visual-heart-rate-monitor-s32k312/. -->
-## 281. Visual Heart Rate Monitor<a id="dm-visual-heart-rate-monitor-s32k312"></a> <a href="#top" style="float:right">⤒</a>
+## 282. Visual Heart Rate Monitor<a id="dm-visual-heart-rate-monitor-s32k312"></a> <a href="#top" style="float:right">⤒</a>
 
 ### Overview
 This example showcases a wearable-style health monitoring application running on the FRDM-S32K312 evaluation board. Using a MAX30101 optical sensor, the system continuously acquires and analyzes PPG signals to provide real-time heart rate and SpO2 measurements. An OLED dashboard displays physiological data alongside a live pulse waveform and animated indicators, while automatic finger-detection logic ensures measurements are only performed when a valid signal is present. The project highlights the integration of sensor interfaces, signal-processing algorithms, display management, and peripheral driver services within a resource-constrained embedded environment.
@@ -5752,7 +5771,7 @@ This example showcases a wearable-style health monitoring application running on
 #### **ACH URL:**        https://mcuxpresso.nxp.com/appcodehub?search=dm-visual-heart-rate-monitor-s32k312
 
 <!-- dm-motion-temperature-freemaster-s32k358/. -->
-## 282. Visualizing Sensor Data with FreeMASTER: Motion and Temperature<a id="dm-motion-temperature-freemaster-s32k358"></a> <a href="#top" style="float:right">⤒</a>
+## 283. Visualizing Sensor Data with FreeMASTER: Motion and Temperature<a id="dm-motion-temperature-freemaster-s32k358"></a> <a href="#top" style="float:right">⤒</a>
 
 ### Overview
 This example demonstrates real-time plotting of motion and temperature sensor data in FreeMASTER with measurements from the FXLS896x 3-axis accelerometer and P3T1750 temperature sensor.
@@ -5769,7 +5788,7 @@ This example demonstrates real-time plotting of motion and temperature sensor da
 #### **ACH URL:**        https://mcuxpresso.nxp.com/appcodehub?search=dm-motion-temperature-freemaster-s32k358
 
 <!-- dm-vital-health-signal-visual-monitor-s32k344/. -->
-## 283. Vital Health Signal Visual Monitor On FRDM-A-S32K344<a id="dm-vital-health-signal-visual-monitor-s32k344"></a> <a href="#top" style="float:right">⤒</a>
+## 284. Vital Health Signal Visual Monitor On FRDM-A-S32K344<a id="dm-vital-health-signal-visual-monitor-s32k344"></a> <a href="#top" style="float:right">⤒</a>
 
 ### Overview
 This demo showcases a real-time health monitoring system built on the FRDM-S32K344 evaluation board. It reads photoplethysmography (PPG) data from a MAX30101 optical sensor — capturing green, red, and infrared LED channels via the hardware LPI2C peripheral — and processes the raw signals to compute heart rate (BPM) and blood oxygen saturation (SpO2) in real time. The results are displayed on an SSD1306 OLED screen driven through a FlexIO-based software I2C channel, featuring a live dashboard with a scrolling waveform graph, an animated heart icon that pulses on each detected beat, and continuously updated BPM and SpO2 readings. Finger presence is detected dynamically using a signal-strength threshold, allowing the system to transition between an idle prompt and active monitoring mode. The example illustrates how biomedical signal processing principles — including digital filtering, adaptive amplitude scaling, beat detection with hysteresis, and ratio-based SpO2 estimation — are applied on an embedded Cortex-M7 platform, emphasising the integration of dual I2C interfaces (hardware LPI2C and FlexIO I2C), GPIO control, and eMIOS timer services to replicate the core functionality of a wearable pulse oximeter
@@ -5790,7 +5809,7 @@ This demo showcases a real-time health monitoring system built on the FRDM-S32K3
 #### **ACH URL:**        https://mcuxpresso.nxp.com/appcodehub?search=dm-vital-health-signal-visual-monitor-s32k344
 
 <!-- dm-reed-low-power-s32k312/. -->
-## 284. Wake Up from Sleep Through Magnetic Detection<a id="dm-reed-low-power-s32k312"></a> <a href="#top" style="float:right">⤒</a>
+## 285. Wake Up from Sleep Through Magnetic Detection<a id="dm-reed-low-power-s32k312"></a> <a href="#top" style="float:right">⤒</a>
 
 ### Overview
 This example demonstrates how to wake up the S32K312 MCU from Standby mode through magnetic detection using the Reed Click board. The reed switch is configured as a WKPU wake-up source, allowing the device to remain in a low-power state while monitoring a magnetic contact. When the magnet is removed, the MCU wakes up, reports the event through UART messages, and activates an LED alarm indication. The application illustrates a low-power door security monitoring use case using the NXP S32K3 RTD drivers and S32 Design Studio.
@@ -5810,7 +5829,7 @@ This example demonstrates how to wake up the S32K312 MCU from Standby mode throu
 #### **ACH URL:**        https://mcuxpresso.nxp.com/appcodehub?search=dm-reed-low-power-s32k312
 
 <!-- dm-gpio-button-wakeup-s32k344/. -->
-## 285. Wake Up from Sleep via GPIO Button Press<a id="dm-gpio-button-wakeup-s32k344"></a> <a href="#top" style="float:right">⤒</a>
+## 286. Wake Up from Sleep via GPIO Button Press<a id="dm-gpio-button-wakeup-s32k344"></a> <a href="#top" style="float:right">⤒</a>
 
 ### Overview
 This demo shows how to configure and use the WKPU (Wake-Up Unit) driver to wake up the S32K344 microcontroller from Standby low-power mode using a GPIO button event and send UART messages using the NXP S32K3 AUTOSAR Real-Time Drivers (RTD) LLD layer and S32 Design Studio. <br />
@@ -5827,7 +5846,7 @@ This demo shows how to configure and use the WKPU (Wake-Up Unit) driver to wake 
 #### **ACH URL:**        https://mcuxpresso.nxp.com/appcodehub?search=dm-gpio-button-wakeup-s32k344
 
 <!-- dm-weather-visual-monitor-s32k344/. -->
-## 286. Weather Visual Monitor<a id="dm-weather-visual-monitor-s32k344"></a> <a href="#top" style="float:right">⤒</a>
+## 287. Weather Visual Monitor<a id="dm-weather-visual-monitor-s32k344"></a> <a href="#top" style="float:right">⤒</a>
 
 ### Overview
 This demo showcases a real-time weather monitoring system built on the FRDM-A-S32K344 evaluation board. It reads environmental data from a BME280 sensor on a MikroE Weather Click — capturing temperature, humidity, and barometric pressure via the hardware LPI2C peripheral — and displays the live readings on an SSD1306 OLED screen driven through a FlexIO-based software I2C channel. This example illustrates the integration of dual I2C interfaces (hardware LPI2C for the sensor, FlexIO I2C for the display), GPIO control, and OsIf timer services on an embedded Cortex-M7 platform to build a compact environmental monitoring station.
@@ -5848,7 +5867,7 @@ This demo showcases a real-time weather monitoring system built on the FRDM-A-S3
 #### **ACH URL:**        https://mcuxpresso.nxp.com/appcodehub?search=dm-weather-visual-monitor-s32k344
 
 <!-- dm-dpp-in-band-provisioning-rt1060-iw612/. -->
-## 287. Wi-Fi Easy Connect (DPP) In-Band Provisioning Demo on RT1060EVKC with IW612<a id="dm-dpp-in-band-provisioning-rt1060-iw612"></a> <a href="#top" style="float:right">⤒</a>
+## 288. Wi-Fi Easy Connect (DPP) In-Band Provisioning Demo on RT1060EVKC with IW612<a id="dm-dpp-in-band-provisioning-rt1060-iw612"></a> <a href="#top" style="float:right">⤒</a>
 
 ### Overview
 This demo enables RT1060EVKC + IW612 to enter DPP enrollee mode and connect to a Wi-Fi network 
@@ -5869,7 +5888,7 @@ using Wi-Fi Easy Connect (DPP) In-Band provisioning.
 #### **ACH URL:**        https://mcuxpresso.nxp.com/appcodehub?search=dm-dpp-in-band-provisioning-rt1060-iw612
 
 <!-- dm-wifi-set-up-ping/. -->
-## 288. Wi-Fi Scan and Connectivity Demo on RW612BGA<a id="dm-wifi-set-up-ping"></a> <a href="#top" style="float:right">⤒</a>
+## 289. Wi-Fi Scan and Connectivity Demo on RW612BGA<a id="dm-wifi-set-up-ping"></a> <a href="#top" style="float:right">⤒</a>
 
 ### Overview
 This is a demo example of Wi-Fi scan, connect and ping with nearby access point using RW612BGA.
@@ -5887,7 +5906,7 @@ This is a demo example of Wi-Fi scan, connect and ping with nearby access point 
 #### **ACH URL:**        https://mcuxpresso.nxp.com/appcodehub?search=dm-wifi-set-up-ping
 
 <!-- dm-wifi-sensing-using-sniffer-on-rw61x-with-zephyr-os/. -->
-## 289. Wi-Fi Sensing using Sniffer on RW61x with Zephyr OS<a id="dm-wifi-sensing-using-sniffer-on-rw61x-with-zephyr-os"></a> <a href="#top" style="float:right">⤒</a>
+## 290. Wi-Fi Sensing using Sniffer on RW61x with Zephyr OS<a id="dm-wifi-sensing-using-sniffer-on-rw61x-with-zephyr-os"></a> <a href="#top" style="float:right">⤒</a>
 
 ### Overview
 This demo demonstrates the Ambient Motion Index (AMI) algorithm on Wi-Fi CSI running on Zephyr RTOS, to detect motion in a residential-like environment using a Wi-Fi Sniffer on RW61x.
@@ -5904,7 +5923,7 @@ This demo demonstrates the Ambient Motion Index (AMI) algorithm on Wi-Fi CSI run
 #### **ACH URL:**        https://mcuxpresso.nxp.com/appcodehub?search=dm-wifi-sensing-using-sniffer-on-rw61x-with-zephyr-os
 
 <!-- dm-wifi-and-ble-provisioning-with-lvgl-on-frdm-rw612-running-on-zephyr-os/. -->
-## 290. Wi-Fi and BLE Provisioning with LVGL UI on FRDM-RW612 running on Zephyr<a id="dm-wifi-and-ble-provisioning-with-lvgl-on-frdm-rw612-running-on-zephyr-os"></a> <a href="#top" style="float:right">⤒</a>
+## 291. Wi-Fi and BLE Provisioning with LVGL UI on FRDM-RW612 running on Zephyr<a id="dm-wifi-and-ble-provisioning-with-lvgl-on-frdm-rw612-running-on-zephyr-os"></a> <a href="#top" style="float:right">⤒</a>
 
 ### Overview
 This demo enables the FRDM-RW612 to provision Wi-Fi credentials over Bluetooth LE. The board acts as a BLE GATT peripheral advertising a custom Wi-Fi provisioning service. A mobile app connects over BLE, writes the target Wi-Fi SSID and password, and the device connects to the Wi-Fi access point using WPA2-PSK. The full provisioning journey is visualized on an LCD-PAR-S035 display through an LVGL v9 user interface.
@@ -5923,7 +5942,7 @@ This demo enables the FRDM-RW612 to provision Wi-Fi credentials over Bluetooth L
 #### **ACH URL:**        https://mcuxpresso.nxp.com/appcodehub?search=dm-wifi-and-ble-provisioning-with-lvgl-on-frdm-rw612-running-on-zephyr-os
 
 <!-- dm-wifi-lcd-connect-frdm-mcxn947/. -->
-## 291. Wi-Fi connect using LCD interface on FRDM-MCXN947 using Wi-Fi expansion board FRDM-IW416-AW-AM510<a id="dm-wifi-lcd-connect-frdm-mcxn947"></a> <a href="#top" style="float:right">⤒</a>
+## 292. Wi-Fi connect using LCD interface on FRDM-MCXN947 using Wi-Fi expansion board FRDM-IW416-AW-AM510<a id="dm-wifi-lcd-connect-frdm-mcxn947"></a> <a href="#top" style="float:right">⤒</a>
 
 ### Overview
  This is a demo example of Wi-Fi connect using LCD interface on FRDM-MCXN947 using Wi-Fi expansion board FRDM-IW416-AW-AM510. 
@@ -5943,7 +5962,7 @@ This demo enables the FRDM-RW612 to provision Wi-Fi credentials over Bluetooth L
 #### **ACH URL:**        https://mcuxpresso.nxp.com/appcodehub?search=dm-wifi-lcd-connect-frdm-mcxn947
 
 <!-- dm-wifi-to-ethernet-bridging-on-rt1170evkb-and-iw612/. -->
-## 292. Wi-Fi to Ethernet Bridging on RT1170EVKB and IW612<a id="dm-wifi-to-ethernet-bridging-on-rt1170evkb-and-iw612"></a> <a href="#top" style="float:right">⤒</a>
+## 293. Wi-Fi to Ethernet Bridging on RT1170EVKB and IW612<a id="dm-wifi-to-ethernet-bridging-on-rt1170evkb-and-iw612"></a> <a href="#top" style="float:right">⤒</a>
 
 ### Overview
 This demo implements a transparent L2 (Layer 2) bridge on the MIMXRT1170-EVKB evaluation board using the IW612 Wi-Fi module (Murata 2EL M.2). The RT1170 acts as a wireless access point (UAP) and bridges Wi-Fi clients directly to the upstream Ethernet network.
@@ -5963,7 +5982,7 @@ This demo implements a transparent L2 (Layer 2) bridge on the MIMXRT1170-EVKB ev
 #### **ACH URL:**        https://mcuxpresso.nxp.com/appcodehub?search=dm-wifi-to-ethernet-bridging-on-rt1170evkb-and-iw612
 
 <!-- dm-wifi-ap-and-ble-peripheral-on-rdrw612bga/. -->
-## 293. WiFi AP and BLE Peripheral on RDRW612BGA<a id="dm-wifi-ap-and-ble-peripheral-on-rdrw612bga"></a> <a href="#top" style="float:right">⤒</a>
+## 294. WiFi AP and BLE Peripheral on RDRW612BGA<a id="dm-wifi-ap-and-ble-peripheral-on-rdrw612bga"></a> <a href="#top" style="float:right">⤒</a>
 
 ### Overview
 The Wi-Fi AP and BLE Peripheral demo application demonstrates an Device Connect with the external STA and start the Iperf server to measure the Wifi Traffic and meanwhile BLE side device work as an advertiser to connect with the central device.
@@ -5981,7 +6000,7 @@ The Wi-Fi AP and BLE Peripheral demo application demonstrates an Device Connect 
 #### **ACH URL:**        https://mcuxpresso.nxp.com/appcodehub?search=dm-wifi-ap-and-ble-peripheral-on-rdrw612bga
 
 <!-- dm-wifi-cli-frdm-mcxn947/. -->
-## 294. WiFi CLI M2 FRDM MCXN947<a id="dm-wifi-cli-frdm-mcxn947"></a> <a href="#top" style="float:right">⤒</a>
+## 295. WiFi CLI M2 FRDM MCXN947<a id="dm-wifi-cli-frdm-mcxn947"></a> <a href="#top" style="float:right">⤒</a>
 
 ### Overview
  This is an example of cli use with wifi on frdm-mcxn947 
@@ -5999,7 +6018,7 @@ The Wi-Fi AP and BLE Peripheral demo application demonstrates an Device Connect 
 #### **ACH URL:**        https://mcuxpresso.nxp.com/appcodehub?search=dm-wifi-cli-frdm-mcxn947
 
 <!-- dm-wifi-provisioning-using-ble/. -->
-## 295. WiFi provisioning using BLE on RT1170 EVKB using Wi-Fi Module Murata 2EL<a id="dm-wifi-provisioning-using-ble"></a> <a href="#top" style="float:right">⤒</a>
+## 296. WiFi provisioning using BLE on RT1170 EVKB using Wi-Fi Module Murata 2EL<a id="dm-wifi-provisioning-using-ble"></a> <a href="#top" style="float:right">⤒</a>
 
 ### Overview
 This is a demo example of Wi-Fi connection using BLE on RT1170 EVKB using Wi-Fi module Murata 2EL.
@@ -6017,7 +6036,7 @@ This is a demo example of Wi-Fi connection using BLE on RT1170 EVKB using Wi-Fi 
 #### **ACH URL:**        https://mcuxpresso.nxp.com/appcodehub?search=dm-wifi-provisioning-using-ble
 
 <!-- dm-mc-pmsm-ncp-frdm-mcxa156/. -->
-## 296. Wireless Co-Processor Enabled Motor Control<a id="dm-mc-pmsm-ncp-frdm-mcxa156"></a> <a href="#top" style="float:right">⤒</a>
+## 297. Wireless Co-Processor Enabled Motor Control<a id="dm-mc-pmsm-ncp-frdm-mcxa156"></a> <a href="#top" style="float:right">⤒</a>
 
 ### Overview
 This demo showcases a distributed Network Co‑Processor (NCP) architecture for motor control applications using the FRDM‑MCXA156 as the main control, running motor control algorithms and controlling the high‑performance wireless co‑processor FRDM-RW612.
@@ -6037,7 +6056,7 @@ This demo showcases a distributed Network Co‑Processor (NCP) architecture for 
 #### **ACH URL:**        https://mcuxpresso.nxp.com/appcodehub?search=dm-mc-pmsm-ncp-frdm-mcxa156
 
 <!-- dm-wireless-rf-test-mode-demo/. -->
-## 297. Wireless RFTM Application for Performance Testing of RW612 board<a id="dm-wireless-rf-test-mode-demo"></a> <a href="#top" style="float:right">⤒</a>
+## 298. Wireless RFTM Application for Performance Testing of RW612 board<a id="dm-wireless-rf-test-mode-demo"></a> <a href="#top" style="float:right">⤒</a>
 
 ### Overview
 This software demonstrates a Custom Wireless RF Test Mode (RFTM) application running on an NXP development board.  <br />
@@ -6059,7 +6078,7 @@ This example is useful for validating wireless performance, range, and stability
 #### **ACH URL:**        https://mcuxpresso.nxp.com/appcodehub?search=dm-wireless-rf-test-mode-demo
 
 <!-- dm-wireless-uart-throughput-on-rt1060evkc-and-iw416/. -->
-## 298. Wireless uart throughput On RT1060EVKC and IW416<a id="dm-wireless-uart-throughput-on-rt1060evkc-and-iw416"></a> <a href="#top" style="float:right">⤒</a>
+## 299. Wireless uart throughput On RT1060EVKC and IW416<a id="dm-wireless-uart-throughput-on-rt1060evkc-and-iw416"></a> <a href="#top" style="float:right">⤒</a>
 
 ### Overview
 he application implements a custom GATT-based Wireless UART Profile that emulates UART over BLE with real-time throughput measurement.
@@ -6079,7 +6098,7 @@ he application implements a custom GATT-based Wireless UART Profile that emulate
 #### **ACH URL:**        https://mcuxpresso.nxp.com/appcodehub?search=dm-wireless-uart-throughput-on-rt1060evkc-and-iw416
 
 <!-- dm-sd-card-write-file-s32k356/. -->
-## 299. Write a file to microSD Card<a id="dm-sd-card-write-file-s32k356"></a> <a href="#top" style="float:right">⤒</a>
+## 300. Write a file to microSD Card<a id="dm-sd-card-write-file-s32k356"></a> <a href="#top" style="float:right">⤒</a>
 
 ### Overview
 This example uses the FatFs R0.15 filesystem layered over the AUTOSAR RTD Mem_43_EEP driver (uSDHC) to write a file.txt to a microSD card on the FRDM-A-S32K356
@@ -6096,7 +6115,7 @@ This example uses the FatFs R0.15 filesystem layered over the AUTOSAR RTD Mem_43
 #### **ACH URL:**        https://mcuxpresso.nxp.com/appcodehub?search=dm-sd-card-write-file-s32k356
 
 <!-- dm-mcx-wireless-uart-leds/. -->
-## 300. [OOBE-MCXW71] Controlling LEDS using BLE Wireless UART<a id="dm-mcx-wireless-uart-leds"></a> <a href="#top" style="float:right">⤒</a>
+## 301. [OOBE-MCXW71] Controlling LEDS using BLE Wireless UART<a id="dm-mcx-wireless-uart-leds"></a> <a href="#top" style="float:right">⤒</a>
 
 ### Overview
  This demo allows the user to interact with the device through a serial terminal and also it can be possible to change the LCD screen via command sent by the IoT Toolbox using a Smartphone. 
@@ -6115,7 +6134,7 @@ This example uses the FatFs R0.15 filesystem layered over the AUTOSAR RTD Mem_43
 #### **ACH URL:**        https://mcuxpresso.nxp.com/appcodehub?search=dm-mcx-wireless-uart-leds
 
 <!-- dm-wifi-sta-mqtt/. -->
-## 301. [RT1060 + IW416] MQTT client using Wi-Fi<a id="dm-wifi-sta-mqtt"></a> <a href="#top" style="float:right">⤒</a>
+## 302. [RT1060 + IW416] MQTT client using Wi-Fi<a id="dm-wifi-sta-mqtt"></a> <a href="#top" style="float:right">⤒</a>
 
 ### Overview
 The WiFi_Cli_STA_MQTT demo application demonstrates Wi-Fi station's connection to an access point while facilitating asynchronous data exchange between the local device and a remote broker via the MQTT protocol.
@@ -6133,7 +6152,7 @@ The WiFi_Cli_STA_MQTT demo application demonstrates Wi-Fi station's connection t
 #### **ACH URL:**        https://mcuxpresso.nxp.com/appcodehub?search=dm-wifi-sta-mqtt
 
 <!-- dm-afci-8ch-mcxn547/. -->
-## 302. afci 8ch mcxn547 demo<a id="dm-afci-8ch-mcxn547"></a> <a href="#top" style="float:right">⤒</a>
+## 303. afci 8ch mcxn547 demo<a id="dm-afci-8ch-mcxn547"></a> <a href="#top" style="float:right">⤒</a>
 
 ### Overview
 afci 8ch mcxn547 demo
@@ -6150,7 +6169,7 @@ afci 8ch mcxn547 demo
 #### **ACH URL:**        https://mcuxpresso.nxp.com/appcodehub?search=dm-afci-8ch-mcxn547
 
 <!-- dm-loc-apps-kw47/. -->
-## 303. demo project to use the module sCan<a id="dm-loc-apps-kw47"></a> <a href="#top" style="float:right">⤒</a>
+## 304. demo project to use the module sCan<a id="dm-loc-apps-kw47"></a> <a href="#top" style="float:right">⤒</a>
 
 ### Overview
 This is demo project about how to use the module sCan. sCan is a middleware software used to simplify CAN communication, it is easy to configure and provides simple sending and receiving functions and the format for transmitting data was specified. It has some defined commands such as reset, data transmission, OTA, Bluetooth settings, the users can extend these commands according to your needs. 
@@ -6169,7 +6188,7 @@ This is demo project about how to use the module sCan. sCan is a middleware soft
 #### **ACH URL:**        https://mcuxpresso.nxp.com/appcodehub?search=dm-loc-apps-kw47
 
 <!-- dm-eiq-genai-flow-demonstrator/. -->
-## 304. eIQ GenAI Flow Demonstrator<a id="dm-eiq-genai-flow-demonstrator"></a> <a href="#top" style="float:right">⤒</a>
+## 305. eIQ GenAI Flow Demonstrator<a id="dm-eiq-genai-flow-demonstrator"></a> <a href="#top" style="float:right">⤒</a>
 
 ### Overview
 The eIQ GenAI Flow Demonstrator is a Conversational AI Pipeline application designed for NXP i.MX95 devices. This Demonstrator Demo enables t following pipeline components:<br /><br />    VIT: "Hey NXP" Wake word, or custom<br />    VoiceID: Speaker recognition<br />    STT: Whisper Small English, moonshine-tiny, moonshine-base<br />    RAG: Embedding model + example database<br />    LLM: Danube or models supported by ARA240<br />    TTS: 16kHz English<br />    VLM: standalone Demonstrator
@@ -6200,7 +6219,7 @@ The eIQ GenAI Flow Demonstrator is a Conversational AI Pipeline application desi
 #### **ACH URL:**        https://mcuxpresso.nxp.com/appcodehub?search=dm-eiq-genai-flow-demonstrator
 
 <!-- nxp-demo-experience-demos-list/scripts/machine_learning/dms -->
-## 305. i.MX Driver Monitor System<a id="nxp-demo-experience-demos-list_scripts_machine_learning_dms"></a> <a href="#top" style="float:right">⤒</a>
+## 306. i.MX Driver Monitor System<a id="nxp-demo-experience-demos-list_scripts_machine_learning_dms"></a> <a href="#top" style="float:right">⤒</a>
 
 ### Overview
  i.MX Driver Monitor System is a vehicle safety system to assess the driver's alertness and warn the driver if needed using a camera and NPU. 
@@ -6219,7 +6238,7 @@ The eIQ GenAI Flow Demonstrator is a Conversational AI Pipeline application desi
 #### **ACH URL:**        https://mcuxpresso.nxp.com/appcodehub?search=dm-i-mx-dms
 
 <!-- nxp-demo-experience-demos-list/scripts/machine_learning/ml_benchmark -->
-## 306. i.MX Machine Learning Benchmark Tool<a id="nxp-demo-experience-demos-list_scripts_machine_learning_ml_benchmark"></a> <a href="#top" style="float:right">⤒</a>
+## 307. i.MX Machine Learning Benchmark Tool<a id="nxp-demo-experience-demos-list_scripts_machine_learning_ml_benchmark"></a> <a href="#top" style="float:right">⤒</a>
 
 ### Overview
  ML Benchmark tool allows to easily compare the performance of TensorFlow Lite models running on CPU (Cortex-A) and NPU, without the need to type in any command. 
@@ -6239,7 +6258,7 @@ The eIQ GenAI Flow Demonstrator is a Conversational AI Pipeline application desi
 #### **ACH URL:**        https://mcuxpresso.nxp.com/appcodehub?search=dm-ml-benchmark
 
 <!-- dm-nafe_rt1170/. -->
-## 307. i.MX RT1170 + NAFE13388 drivers and demos<a id="dm-nafe_rt1170"></a> <a href="#top" style="float:right">⤒</a>
+## 308. i.MX RT1170 + NAFE13388 drivers and demos<a id="dm-nafe_rt1170"></a> <a href="#top" style="float:right">⤒</a>
 
 ### Overview
  This example demonstrates how to use NAFE13388 and i.MXRT1170 to sample analog signals. The results are either shown in a serial terminal window or in waveforms by using the FreeMASTER Run-Time Debugging Tool. 
@@ -6257,7 +6276,7 @@ The eIQ GenAI Flow Demonstrator is a Conversational AI Pipeline application desi
 #### **ACH URL:**        https://mcuxpresso.nxp.com/appcodehub?search=dm-nafe_rt1170
 
 <!-- dm-i-mx-rt1170-android-phone-screen-mirroring/. -->
-## 308. i.MX RT1170 Mirror and control android phone using Zephyr<a id="dm-i-mx-rt1170-android-phone-screen-mirroring"></a> <a href="#top" style="float:right">⤒</a>
+## 309. i.MX RT1170 Mirror and control android phone using Zephyr<a id="dm-i-mx-rt1170-android-phone-screen-mirroring"></a> <a href="#top" style="float:right">⤒</a>
 
 ### Overview
 This application demonstrates how to mirror and control an Android phone from an RT1170-EVKB running Zephyr. The Android screen is captured, encoded in MJPEG, and transmitted over Wi‑Fi or Ethernet to the RT1170-EVKB, where it is decoded and displayed on the LCD. The demo also supports touch input, allowing the user to control the phone directly from the RT1170’s touchscreen.
@@ -6278,7 +6297,7 @@ This application demonstrates how to mirror and control an Android phone from an
 #### **ACH URL:**        https://mcuxpresso.nxp.com/appcodehub?search=dm-i-mx-rt1170-android-phone-screen-mirroring
 
 <!-- dm-rt1180-hsb/. -->
-## 309. i.MX RT1180 based Holoscan Sensor Bridge (HSB)<a id="dm-rt1180-hsb"></a> <a href="#top" style="float:right">⤒</a>
+## 310. i.MX RT1180 based Holoscan Sensor Bridge (HSB)<a id="dm-rt1180-hsb"></a> <a href="#top" style="float:right">⤒</a>
 
 ### Overview
 This demonstration showcases NXP’s i.MX RT1180 microcontroller as a Holoscan Sensor Bridge (HSB) device, enabling high speed data communication from i.MX RT1180 to an NVIDIA GPU using RoCEv2 (RDMA over Converged Ethernet) protocol.
@@ -6297,7 +6316,7 @@ This demonstration showcases NXP’s i.MX RT1180 microcontroller as a Holoscan S
 #### **ACH URL:**        https://mcuxpresso.nxp.com/appcodehub?search=dm-rt1180-hsb
 
 <!-- nxp-demo-experience-demos-list/scripts/machine_learning/imx_smart_fitness -->
-## 310. i.MX Smart Fitness<a id="nxp-demo-experience-demos-list_scripts_machine_learning_imx_smart_fitness"></a> <a href="#top" style="float:right">⤒</a>
+## 311. i.MX Smart Fitness<a id="nxp-demo-experience-demos-list_scripts_machine_learning_imx_smart_fitness"></a> <a href="#top" style="float:right">⤒</a>
 
 ### Overview
  i.MX Smart Fitness tracks the 'squats' fitness exercise using a camera and NPU on i.MX Applications Processors. 
@@ -6316,7 +6335,7 @@ This demonstration showcases NXP’s i.MX RT1180 microcontroller as a Holoscan S
 #### **ACH URL:**        https://mcuxpresso.nxp.com/appcodehub?search=dm-i-mx-smart-fitness
 
 <!-- nxp-demo-experience-demos-list/scripts/multimedia/smart_kitchen -->
-## 311. i.MX Smart Kitchen<a id="nxp-demo-experience-demos-list_scripts_multimedia_smart_kitchen"></a> <a href="#top" style="float:right">⤒</a>
+## 312. i.MX Smart Kitchen<a id="nxp-demo-experience-demos-list_scripts_multimedia_smart_kitchen"></a> <a href="#top" style="float:right">⤒</a>
 
 ### Overview
  i.MX Smart Kitchen emulates an interactive kitchen through a GUI controlled by voice commands. 
@@ -6336,7 +6355,7 @@ This demonstration showcases NXP’s i.MX RT1180 microcontroller as a Holoscan S
 #### **ACH URL:**        https://mcuxpresso.nxp.com/appcodehub?search=dm-i-mx-smart-kitchen
 
 <!-- nxp-demo-experience-demos-list/scripts/multimedia/gstreamer/video_test -->
-## 312. i.MX V4L2 Video Test Tool<a id="nxp-demo-experience-demos-list_scripts_multimedia_gstreamer_video_test"></a> <a href="#top" style="float:right">⤒</a>
+## 313. i.MX V4L2 Video Test Tool<a id="nxp-demo-experience-demos-list_scripts_multimedia_gstreamer_video_test"></a> <a href="#top" style="float:right">⤒</a>
 
 ### Overview
  Voice test shows an example GStreamer video pipeline on screen. 
@@ -6361,7 +6380,7 @@ This demonstration showcases NXP’s i.MX RT1180 microcontroller as a Holoscan S
 #### **ACH URL:**        https://mcuxpresso.nxp.com/appcodehub?search=dm-video-test
 
 <!-- nxp-demo-experience-demos-list/scripts/machine_learning/low_power_ml -->
-## 313. i.MX93 Low Power Machine Learning<a id="nxp-demo-experience-demos-list_scripts_machine_learning_low_power_ml"></a> <a href="#top" style="float:right">⤒</a>
+## 314. i.MX93 Low Power Machine Learning<a id="nxp-demo-experience-demos-list_scripts_machine_learning_low_power_ml"></a> <a href="#top" style="float:right">⤒</a>
 
 ### Overview
 This Low Power Machine Learning (ML) application showcases the i.MX 93's machine learning capabilities in low power use case by using Cortex-M33 core to run ML model inference with tflite-micro framework. When running the application, the Cortex-A55 core, which runs Linux, will be put into suspend mode to save power consumption. NPU is not used in this application for the same reason.
@@ -6379,7 +6398,7 @@ This Low Power Machine Learning (ML) application showcases the i.MX 93's machine
 #### **ACH URL:**        https://mcuxpresso.nxp.com/appcodehub?search=i-mx93-low-power-ml
 
 <!-- meta-smart-appliance/. -->
-## 314. i.MX93 Smart Appliance for MATTER<a id="meta-smart-appliance"></a> <a href="#top" style="float:right">⤒</a>
+## 315. i.MX93 Smart Appliance for MATTER<a id="meta-smart-appliance"></a> <a href="#top" style="float:right">⤒</a>
 
 ### Overview
 i.MX93 Smart Appliance Demo <br />Features:<br /><ul><li>Board level power &lt; 400mW in DSM</li><li>Fast boot from power on to GUI </li><li>GUI design by LVGL_V8.3.5</li><li>Vision inference
@@ -6400,7 +6419,7 @@ board power measurement</li></ul>
 #### **ACH URL:**        https://mcuxpresso.nxp.com/appcodehub?search=short-title-i-mx93-smart-appliance
 
 <!-- dm-low-power-measurement-on-mcxn236/. -->
-## 315. low power measurement on mcxn236<a id="dm-low-power-measurement-on-mcxn236"></a> <a href="#top" style="float:right">⤒</a>
+## 316. low power measurement on mcxn236<a id="dm-low-power-measurement-on-mcxn236"></a> <a href="#top" style="float:right">⤒</a>
 
 ### Overview
  The low power measurement demo is used to reproduce the power consumption and wake-up time in the datasheet on the FRDM-MCXN236 board. 
@@ -6418,7 +6437,7 @@ board power measurement</li></ul>
 #### **ACH URL:**        https://mcuxpresso.nxp.com/appcodehub?search=dm-low-power-measurement-on-mcxn236
 
 <!-- dm-matter-zigbee-bridge-rw612/. -->
-## 316. matter zigbee bridge rw612<a id="dm-matter-zigbee-bridge-rw612"></a> <a href="#top" style="float:right">⤒</a>
+## 317. matter zigbee bridge rw612<a id="dm-matter-zigbee-bridge-rw612"></a> <a href="#top" style="float:right">⤒</a>
 
 ### Overview
  This demo provide user how to integrate non-matter device as zigbee nodes to Matter enviroment 
@@ -6436,7 +6455,7 @@ board power measurement</li></ul>
 #### **ACH URL:**        https://mcuxpresso.nxp.com/appcodehub?search=dm-matter-zigbee-bridge-rw612
 
 <!-- dm-mcxn947-lcd-heart-rate-spo2/. -->
-## 317. vital signal monitor<a id="dm-mcxn947-lcd-heart-rate-spo2"></a> <a href="#top" style="float:right">⤒</a>
+## 318. vital signal monitor<a id="dm-mcxn947-lcd-heart-rate-spo2"></a> <a href="#top" style="float:right">⤒</a>
 
 ### Overview
  The project is vital sign monitor that use a pulse-oximeter sensor to obtain the values and uses an LCD to show the values and the graphics of the measurements. 
@@ -6457,7 +6476,7 @@ board power measurement</li></ul>
 #### **ACH URL:**        https://mcuxpresso.nxp.com/appcodehub?search=dm-mcxn947-lcd-heart-rate-spo2
 
 <!-- nxp-appcodehub/dm-wolfssh-rgb-server-with-zephyr -->
-## 318. wolfSSH RGB Server using Zephyr RTOS<a id="nxp-appcodehub_dm-wolfssh-rgb-server-with-zephyr"></a> <a href="#top" style="float:right">⤒</a>
+## 319. wolfSSH RGB Server using Zephyr RTOS<a id="nxp-appcodehub_dm-wolfssh-rgb-server-with-zephyr"></a> <a href="#top" style="float:right">⤒</a>
 
 ### Overview
  This demo demostrates capabilities of new FRDM-MCXN947.<br><a href="https://github.com/wolfSSL/nxp-appcodehub/tree/main/dm-wolfssh-rgb-server-with-zephyr#demo" target="_blank"></a>Creating a simple server using the Zephyr RTOS and wolfSSL to utilize the networking capabilities of the FRDM-MCXN947 through its ethernet port. 
@@ -6475,7 +6494,7 @@ board power measurement</li></ul>
 #### **ACH URL:**        https://mcuxpresso.nxp.com/appcodehub?search=dm-wolfssh-rgb-server-with-zephyr
 
 <!-- nxp-appcodehub/dm-wolfmqtt-publisher-client-with-zephyr -->
-## 319. wolfSSL MQTT AWS Test using Zephyr RTOS<a id="nxp-appcodehub_dm-wolfmqtt-publisher-client-with-zephyr"></a> <a href="#top" style="float:right">⤒</a>
+## 320. wolfSSL MQTT AWS Test using Zephyr RTOS<a id="nxp-appcodehub_dm-wolfmqtt-publisher-client-with-zephyr"></a> <a href="#top" style="float:right">⤒</a>
 
 ### Overview
  This demo demostrate capabilities of new FRDM-MCXN947.<br><a href="https://github.com/wolfSSL/nxp-appcodehub/tree/main/dm-wolfmqtt-publisher-client-with-zephyr#demo" target="_blank"></a>Simple connects to an AWS broker subscribes, and publishes a message. 
@@ -6493,7 +6512,7 @@ board power measurement</li></ul>
 #### **ACH URL:**        https://mcuxpresso.nxp.com/appcodehub?search=dm-wolfmqtt-publisher-client-with-zephyr
 
 <!-- nxp-appcodehub/dm-wolfssl-tls-hello-server-pqc-with-zephyr -->
-## 320. wolfSSL TLSv1.3 Hello Server Doing Post-Quantum Cryptography using Zephyr RTOS<a id="nxp-appcodehub_dm-wolfssl-tls-hello-server-pqc-with-zephyr"></a> <a href="#top" style="float:right">⤒</a>
+## 321. wolfSSL TLSv1.3 Hello Server Doing Post-Quantum Cryptography using Zephyr RTOS<a id="nxp-appcodehub_dm-wolfssl-tls-hello-server-pqc-with-zephyr"></a> <a href="#top" style="float:right">⤒</a>
 
 ### Overview
 It starts with running our benchmarks for the wolfCrypt library and getting performance numbers for all enable algorithms which in this case includes ML-KEM and ML-DSA. Once the benchmarks are done, a TLS 1.3 server is started. Importantly, this server is configured to support the post-quantum algorithms ML-KEM and ML-DSA.
@@ -6511,7 +6530,7 @@ It starts with running our benchmarks for the wolfCrypt library and getting perf
 #### **ACH URL:**        https://mcuxpresso.nxp.com/appcodehub?search=wolfssl-tls-1-3-example-using-pqc-on-zephyr
 
 <!-- nxp-appcodehub/dm-wolftpm-wolfssl-tls-with-zephyr -->
-## 321. wolfSSL TLSv1.3 Hello Server using Zephyr RTOS<a id="nxp-appcodehub_dm-wolftpm-wolfssl-tls-with-zephyr"></a> <a href="#top" style="float:right">⤒</a>
+## 322. wolfSSL TLSv1.3 Hello Server using Zephyr RTOS<a id="nxp-appcodehub_dm-wolftpm-wolfssl-tls-with-zephyr"></a> <a href="#top" style="float:right">⤒</a>
 
 ### Overview
  Creating a simple server using the Zephyr RTOS and wolfSSL to utilize the networking capabilities of the FRDM-MCXN947 through its ethernet port. 
