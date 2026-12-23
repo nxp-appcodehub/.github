@@ -1217,6 +1217,7 @@ Typical use cases of PMSM/BLDC motors with low-resolution speed/position sensors
 #### Categories:         Motor Control 
 #### Application format: Project File (MCUX/MDK/IAR)
 #### Compatible boards:
+* [FRDM-MCXA344]()
 
 #### Expansion boards
 * [FRDM-MC-LVPMSM](https://mcuxpresso.nxp.com/eb-hub/product/frdm-mc-lvpmsm)
